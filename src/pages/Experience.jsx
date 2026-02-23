@@ -96,7 +96,7 @@ export default function Experience() {
   return (
     <div className="pt-16">
       {/* ── PAGE HERO ── */}
-      <section className="relative py-32 px-6 text-center overflow-hidden">
+      <section className="relative py-12 md:py-16 lg:py-20 px-6 text-center overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_0%,rgba(20,184,166,0.10),transparent)]" />
         <div className="relative max-w-3xl mx-auto">
           <p className="text-teal-400 text-[10px] tracking-[0.35em] uppercase mb-5">The Experience</p>
